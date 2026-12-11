@@ -1,0 +1,12 @@
+{
+  "name": "api-ticket",
+  "version": "1.0.0",
+  "description": "API de gerenciamento de tickets para suporte técnico",
+  "main": "src/server.js",
+  "type": "module",
+  "scripts": {
+    "dev": "node --watch src/server.js"
+  },
+  "author": "Vitor Costa",
+  "license": "ISC"
+}
